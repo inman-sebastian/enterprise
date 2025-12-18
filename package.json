@@ -1,0 +1,14 @@
+{
+    "name": "enterprise",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "packageManager": "pnpm@10.26.0",
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "devDependencies": {
+        "turbo": "^2.6.3"
+    }
+}

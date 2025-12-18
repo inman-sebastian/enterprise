@@ -1,0 +1,9 @@
+{
+    "name": "@enterprise/config",
+    "description": "Shared configuration files for Enterprise projects",
+    "version": "1.0.0",
+    "exports": {
+        "./tsconfig.base.json": "./tsconfig.base.json",
+        "./tsconfig.package.json": "./tsconfig.package.json"
+    }
+}
